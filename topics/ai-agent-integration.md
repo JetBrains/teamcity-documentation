@@ -99,7 +99,7 @@ You can add the server without issuing a user token or passing it in the AI agen
 ```JSON
 {
   "mcpServers": {
-        "TeamCity nightly": {
+        "TeamCity": {
             "type": "http",
             "url": "<TeamCity-server-URL>/app/mcp",
             // Skip setting up auth settings
@@ -156,7 +156,7 @@ Open IDE settings and paste the following JSON snippet to add a global/project/w
 ```JSON
 {
   "mcpServers": {
-        "TeamCity nightly": {
+        "TeamCity": {
             "type": "http",
             "url": "<TeamCity-server-URL>/app/mcp",
             "headers": {
