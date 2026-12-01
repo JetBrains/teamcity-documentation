@@ -121,6 +121,7 @@ Learn more: [](build-results-page.md)
     <ul>
         <li>Builds using Maven 4.1.0 do not display the <b>Maven</b> tab on their <a href="build-results-page.md">build results pages</a>. See <a href="https://youtrack.jetbrains.com/issue/TW-106019">TW-106019</a> for details.</li>
         <li>If a project's versioned settings contain both pipelines and build configurations, the TeamCity UI shows only the first pipeline declared in these settings. See <a href="https://youtrack.jetbrains.com/issue/TW-105982">TW-105982</a> for details.</li>
+        <li>Certain cloud intances may face the <code>Java.lang.NoClassDefFoundError: software/amazon/awssdk/services/ecr/EcrClient</code> error when loading project kDSL versioned settings. This issue is caused by the updated version of Maven: version 3.9.16 does not copy JVM properties into new resolver sessions, and thus cannot evaluate AWS SDK POM’s JDK profiles. We are updating affected TeamCity Cloud instances to address the problem. If you need an urgent workaround, declare the missing libraries directly in <code>.teamcity/pom.xml</code> and reload versioned settings.</li>
     </ul>
     </def>
     <def title="Implemented features" default-state="collapsed">
