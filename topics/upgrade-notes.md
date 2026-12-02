@@ -1,6 +1,11 @@
 [//]: # (title: Upgrade Notes)
 [//]: # (help-id: Upgrade Notes)
 
+## Changes from 2026.1.6 to 2026.1.7
+{id="2026.1.7"}
+
+No potential breaking changes.
+
 ## Changes from 2026.1.5 to 2026.1.6
 {id="2026.1.6"}
 
