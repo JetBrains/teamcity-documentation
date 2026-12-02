@@ -42,6 +42,13 @@ In previous versions, we removed the potentially unsafe "Service account" option
 
 Starting with version 2026.3, this option is completely disabled. Existing Kubernetes profiles that use this auth strategy will no longer work; make sure to choose a different [AuthStrategy option](https://teamcity.jetbrains.com/app/dsl-documentation/root/kubernetes-cloud-profile/auth-strategy/index.html) for these existing connections.
 
+### Deprecated Maven Tab in Build Configurations
+
+Build configurations that process Maven projects no longer display their **Maven** tabs. This tab provided very basic information about dependencies and is not compatible with newly supported Maven POM 4.1.0.
+
+This change only applies to build configurations' tab. Individual builds still display their [**Maven build info** tabs](build-results-page.md#Maven+Build+Info+Tab) with detailed information about this particular build.
+
+
 ### Known Issues
 {id="known-issues-2026.3"}
 
