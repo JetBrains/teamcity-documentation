@@ -48,6 +48,7 @@ Starting with version 2026.3, this option is completely disabled. Existing Kuber
 Unlike the other changes on this page, known issues are unintended side effects that we are already working to resolve in upcoming updates.
 
 * If a project's versioned settings contain both pipelines and build configurations, the TeamCity UI shows only the first pipeline declared in these settings. See [TW-105982](https://youtrack.jetbrains.com/issue/TW-105982) for details.
+<!--* [](configuring-maven-triggers.md#Maven+Snapshot+Dependency+Trigger) and [](configuring-maven-triggers.md#Maven+Artifact+Dependency+Trigger) are not available for projects using Maven POM 4.1.0.-->
 
 ### Bundled Tools Update
 {id="bundled-tools-updates-2026-2-3"}
