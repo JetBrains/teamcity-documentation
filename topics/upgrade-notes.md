@@ -47,7 +47,6 @@ Starting with version 2026.3, this option is completely disabled. Existing Kuber
 
 Unlike the other changes on this page, known issues are unintended side effects that we are already working to resolve in upcoming updates.
 
-* Builds using Maven 4.1.0 do not display the **Maven** tab on their [build results pages](build-results-page.md). See [TW-106019](https://youtrack.jetbrains.com/issue/TW-106019) for details.
 * If a project's versioned settings contain both pipelines and build configurations, the TeamCity UI shows only the first pipeline declared in these settings. See [TW-105982](https://youtrack.jetbrains.com/issue/TW-105982) for details.
 
 ### Bundled Tools Update
