@@ -2,6 +2,12 @@
 [//]: # (help-id: Upgrade Notes)
 
 
+## Changes from 2026.2.2 to 2026.2.3
+{id="2026.2.3"}
+
+No potential breaking changes.
+
+
 ## Changes from 2026.2.1 to 2026.2.2
 {id="2026.2.2"}
 
