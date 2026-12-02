@@ -23,8 +23,8 @@
 |[Unity Hub](https://unity.com/unity-hub)|3.22.6|
 |[Python](https://www.python.org/)|3.13.18|
 |[pip](https://pip.pypa.io/en/stable/)|26.3|
-|[uv](https://docs.astral.sh/uv/)|0.13.9|
-|[Homebrew](https://brew.sh/)|7.0.15|
+|[uv](https://docs.astral.sh/uv/)|0.13.10|
+|[Homebrew](https://brew.sh/)|7.0.16|
 |[NVM](https://github.com/nvm-sh/nvm)|0.40.8|
 |[RVM](https://rvm.io/)|1.29.12-next|
 |[Ruby 3.3](https://www.ruby-lang.org/en/)|3.3.12|
@@ -41,7 +41,7 @@
 |[Unity 2022](https://unity.com/)|2022.3.62f3|
 |[Unity 6](https://unity.com/)|6000.3.22f1|
 |[Unity (default)](https://unity.com/)|2022.3.62f3|
-|[AWS CLI](https://aws.amazon.com/cli/)|2.41.2|
+|[AWS CLI](https://aws.amazon.com/cli/)|2.42.4|
 |[Google Cloud SDK](https://cloud.google.com/sdk)|590.0.1|
 |[PowerShell](https://docs.microsoft.com/en-us/powershell/)|7.6.3|
 |[.NET 6](https://dotnet.microsoft.com/)|6.0.428|
