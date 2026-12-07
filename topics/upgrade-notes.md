@@ -5,7 +5,11 @@
 ## Changes from 2026.2.2 to 2026.2.3
 {id="2026.2.3"}
 
-No potential breaking changes.
+### Kubernetes Auth Strategies Change
+
+In previous versions, we removed the potentially unsafe "Service account" option from the **Authentication strategy** setting of [Kubernetes connections](configuring-connections.md#Kubernetes) and [Kubernetes cloud profiles](setting-up-teamcity-for-kubernetes.md#Kubernetes+Cloud+Profile+Configuration). However, it was still possible to use this strategy when using Kotlin DSL instead of TeamCity UI.
+
+Starting with version 2026.3, this option is completely disabled. Existing Kubernetes profiles that use this auth strategy will no longer work; make sure to choose a different [AuthStrategy option](https://teamcity.jetbrains.com/app/dsl-documentation/root/kubernetes-cloud-profile/auth-strategy/index.html) for these existing connections.
 
 
 ## Changes from 2026.2.1 to 2026.2.2
