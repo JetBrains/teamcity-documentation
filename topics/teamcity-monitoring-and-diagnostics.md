@@ -15,6 +15,13 @@ This article describes the diagnostics tools available in __Admin | Diagnostics_
 >
 {style="tip"}
 
+
+## Server Diagnostics with AI Agents
+
+The `teamcity-diagnostics` skill teaches an AI coding agent (for example, Claude Code, Cursor, or Junie) how to investigate performance and stability problems of a self-hosted TeamCity server. The agent works the way a TeamCity support engineer would: it reads the server's logs, thread dumps, metrics, and REST API through [TeamCity CLI](teamcity-cli.md), cross-checks what it finds, and reports the cause with the evidence behind it.
+
+Read this aricle for more information: [](teamcity-diagnostics-skill.md).
+
 ## Troubleshooting
 
 This tab provides a number of indicators helping you to detect and address issues with the TeamCity server performance.

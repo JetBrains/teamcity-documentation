@@ -134,7 +134,7 @@ The TeamCity MCP toolset includes tools that can edit build configurations, pipe
 
 3. Choose your prompt and skill wording carefully to set boundaries for what an AI agent can do. Treat this as a supplementary precaution, not a substitute for the technical controls above: an agent can still misread or disregard instructions.
 
-Finally, consider [limiting the access token's request rate](#Access+token+rate+limits). Beyond preventing accidental request spikes from a misbehaving agent, its dry-run mode lets you review an agent's request pattern in the audit log without blocking it outright.
+Finally, consider [limiting the access token's request rate](#Access+token+rate+limits). Beyond preventing accidental request spikes from a misbehaving agent, its dry-run mode lets you review an agent's request pattern in `teamcity-server.log` without blocking it outright.
 {instance="tc"}
 
 ### Examples
@@ -280,6 +280,10 @@ To prevent or resolve this issue, use the `teamcity.http.limiter.maxParralelRequ
 teamcity.http.limiter.maxParralelRequestPerUser=20
 ```
 
-For troubleshooting, set the limit to a desired value and enable the `teamcity.http.limiter.dryRun=true` property. In this mode, TeamCity does not block excessive requests, but it records them in the [audit log](tracking-user-actions.md).
+For troubleshooting, set the limit to a desired value and enable the `teamcity.http.limiter.dryRun=true` property. In this mode, TeamCity does not block excessive requests, but it records them in the [teamcity-server.log](teamcity-server-logs.md):
+
+> Detected too many parallel requests (current: 10, limit: 10) from user with id=42, not limiting because dry-run is enabled.
+> 
+{style="quote"}
 
 </snippet>
