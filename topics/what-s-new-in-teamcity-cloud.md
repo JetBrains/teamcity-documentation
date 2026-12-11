@@ -10,12 +10,12 @@
 <deflist collapsible="true">
     <def title="Implemented features" default-state="collapsed">
         <ul>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-100833"><b>TW-100833</b></a> — Zoom in/out for Pipeline graph</li>
             <li><a href="https://youtrack.jetbrains.com/issue/TW-105060"><b>TW-105060</b></a> — Merge Runners: UI schemas for runners in pipeline jobs</li>
         </ul>
     </def>
     <def title="Minor improvements" default-state="collapsed">
         <ul>
-            <li><a href="https://youtrack.jetbrains.com/issue/TW-100833"><b>TW-100833</b></a> — Zoom in/out for Pipeline graph</li>
             <li><a href="https://youtrack.jetbrains.com/issue/TW-86800"><b>TW-86800</b></a> — Trigger a scheduled build via rest api</li>
         </ul>
     </def>
