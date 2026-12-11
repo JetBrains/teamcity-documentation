@@ -4,7 +4,77 @@
 
 ## Build ???, 15 December 2026
 
-<!--Automation-->
+<deflist collapsible="true">
+    <def title="Implemented features" default-state="collapsed">
+        <ul>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105060"><b>TW-105060</b></a> — Merge Runners: UI schemas for runners in pipeline jobs</li>
+        </ul>
+    </def>
+    <def title="Minor improvements" default-state="collapsed">
+        <ul>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-86800"><b>TW-86800</b></a> — Trigger a scheduled build via rest api</li>
+        </ul>
+    </def>
+    <def title="Fixed bugs" default-state="collapsed">
+        <ul>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105230"><b>TW-105230</b></a> — FUS: pipeline.state ouput parameter schema error</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106354"><b>TW-106354</b></a> — Opening a project's Overview page in TeamCity 2026.3 (268273) returns HTTP 400 "Request header is too large"</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105256"><b>TW-105256</b></a> — Converting a script step to Maven in the visual editor drops the step's other settings</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105675"><b>TW-105675</b></a> — Secondary nodes stop processing cross-node events for up to 35 minutes after VCS changes cache cleanup</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106080"><b>TW-106080</b></a> — Cleanup UI shows interrupted cleanup run as the last cleanup; duration of last completed cleanup is not shown</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106126"><b>TW-106126</b></a> — Kotlin DSL UI patch addressed by ID can apply to a different entity whose UUID has the same text</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106123"><b>TW-106123</b></a> — Kotlin DSL: `copy()` of a build configuration, project or cleanup drops its keep rules</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106018"><b>TW-106018</b></a> — TeamCity may not be able to load a build from the queue if it has corrupted secure parameter</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-92728"><b>TW-92728</b></a> — Artifacts are not getting downloaded due to which personal builds are failing.</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106113"><b>TW-106113</b></a> — CSAT popup: "Ask me later" menu does not open in Safari</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105815"><b>TW-105815</b></a> — Kotlin DSL: retrySettings { maxAttempts = N } runs a failed dependency N + 1 times</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106156"><b>TW-106156</b></a> — CSAT popup: focus outline around "Ask me later" is clipped</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106155"><b>TW-106155</b></a> — CSAT popup: unnecessary tooltip in the "Ask me later" menu</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-104971"><b>TW-104971</b></a> — Merge Runners: runner names differ from build configurations, and icons are missing</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-104973"><b>TW-104973</b></a> — Merge runners: The  script content fields for some runners are too small and don't allow a line break</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106017"><b>TW-106017</b></a> — Agent page keeps showing "Will be enabled automatically …" after the schedule is cancelled</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-89032"><b>TW-89032</b></a> — Build chain dependencies may contain multiple builds from the same build configuration on dependency cancellation and restart</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105987"><b>TW-105987</b></a> — Broken Project Overview page layout while pipelines are loading</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105309"><b>TW-105309</b></a> — DSL offload: Add label for the agent pool selector</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106209"><b>TW-106209</b></a> — Commit Status Publisher: one publisher that fails to initialize stops all other publishers on the build configuration</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-103014"><b>TW-103014</b></a> — S3 presigned URL issuing fails with Default Credentials Provider Chain AWS connection</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106237"><b>TW-106237</b></a> — filter in "add roles" dialog doesn't work properly</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106219"><b>TW-106219</b></a> — Merge Runners: path picker ignores a selected directory in NuGet Pack and NuGet Publish steps</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106289"><b>TW-106289</b></a> — K8S connection's service account and server profile auth strategies should not be usable by default</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106210"><b>TW-106210</b></a> — PipelinesStateCollector sets incorrect number_of_custom_job_names</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106179"><b>TW-106179</b></a> — VCS Settings application error: java.lang.NoClassDefFoundError: software/amazon/awssdk/services/ecr/EcrClient</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106242"><b>TW-106242</b></a> — Parallel tests batches not reused in feature branch: same commit gets a new test split</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106197"><b>TW-106197</b></a> — Adding fallback instance types to an EC2 cloud image stops all instances from starting when the launch template defines security groups at the top level</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105822"><b>TW-105822</b></a> — Build log for a pipeline run is highly confusing</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105795"><b>TW-105795</b></a> — Merge Runners: multi-line fields lose their line breaks in the Visual editor</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106236"><b>TW-106236</b></a> — "Edit Favorites" dialog: adding or removing a favorite from the tree after a search does not update the dialogue UI</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105545"><b>TW-105545</b></a> — Agent-side DSL failed generator build is accepted when it produced the generated_settings artifact</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-103615"><b>TW-103615</b></a> — Pipeline branch selector stays pinned to the previous branch without a drop-down after switching from a single-branch pipeline</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-99967"><b>TW-99967</b></a> — Kubernetes cloud plugin: intermittent HTTP 401 Unauthorized when initializing cloud client for EKS cluster</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106382"><b>TW-106382</b></a> — Rephrase "Automatic server update is enabled" on the Updates page</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105574"><b>TW-105574</b></a> — Agent-side DSL compilation cannot be enabled on a Perforce VCS root without stream support: "Cannot generate settings on agent for revision without branch"</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106387"><b>TW-106387</b></a> — Zoom in/out: enable by default</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106139"><b>TW-106139</b></a> — Amazon EC2: spot fleet instance start fails with "Request has expired" instead of refreshing AWS Connection credentials</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106112"><b>TW-106112</b></a> — CSAT popup shows right after a major upgrade if "Ask me later" has a past date</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-101181"><b>TW-101181</b></a> — Parameterized VCS roots and checkout rules ignore override.dep.* values</li>
+        </ul>
+    </def>
+    <def title="Resolved performance issues" default-state="collapsed">
+        <ul>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106046"><b>TW-106046</b></a> — Don't filter out fixed tests by default</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105424"><b>TW-105424</b></a> — EC2 cloud profile editor loads slowly when the account has many launch templates</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106320"><b>TW-106320</b></a> — REST API: default build fields calculate changes for the whole snapshot dependency chain</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-105720"><b>TW-105720</b></a> — Force-pushed branch during git changes collection might stall other operations if many chains are queued</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106324"><b>TW-106324</b></a> — Every server node reads the whole node_events table several times a minute to find new nodes</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-98483"><b>TW-98483</b></a> — Slow native git changes collection with a large number of refs</li>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-106399"><b>TW-106399</b></a> — VCS changes cleaner overflows PostgreSQL subtransactions and stalls the database after Clean-up</li>
+        </ul>
+    </def>
+    <def title="Security" default-state="collapsed">
+        22 security problems have been fixed. To learn more about fixed vulnerabilities directly related to TeamCity, check out our <a href="https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity+Cloud">Security Bulletin</a>.
+        <note>Security bulletins are typically published a few days after the release date.</note>
+    </def>
+</deflist>
 
 
 
