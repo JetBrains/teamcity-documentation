@@ -4,6 +4,9 @@
 
 ## Build ???, 15 December 2026
 
+### Full changelog
+{id=changelog-2027.1.1}
+
 <deflist collapsible="true">
     <def title="Implemented features" default-state="collapsed">
         <ul>
@@ -12,6 +15,7 @@
     </def>
     <def title="Minor improvements" default-state="collapsed">
         <ul>
+            <li><a href="https://youtrack.jetbrains.com/issue/TW-100833"><b>TW-100833</b></a> — Zoom in/out for Pipeline graph</li>
             <li><a href="https://youtrack.jetbrains.com/issue/TW-86800"><b>TW-86800</b></a> — Trigger a scheduled build via rest api</li>
         </ul>
     </def>
