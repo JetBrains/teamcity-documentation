@@ -61,6 +61,8 @@ GRANT EXECUTE ON TYPE::dbo.Varchar1000Type TO [teamcity_db_user];
 GRANT EXECUTE ON TYPE::dbo.IntegerType TO [teamcity_db_user];
 ```
 
+For an external Oracle database, grant the TeamCity user account the `CREATE TYPE` permission. This permission is only required for upgrading older TeamCity instances to version 2026.2, since this process involves creating the Oracle `NUMBER_10_ARRAY` collection type. For routine operations and new TeamCity installations, the [default](set-up-external-database.md#Oracle) `CREATE SESSION` and `CREATE TABLE` permissions are sufficient. 
+
 ### BuildQueue Security Checks
 
 In response to a security issue identified and fixed in this release, we have tightened permission checks for REST API calls to the [`/app/rest/buildQueue`](https://www.jetbrains.com/help/teamcity/rest/start-and-cancel-builds.html) endpoint. Callers without the [_Customize build parameters_](managing-roles-and-permissions.md) permission can no longer trigger builds with modified parameters. This prevents potential attacks that inject malicious data through custom build parameters, but may affect integrations that relied on the previous behavior. If your `buildQueue` requests now return a 403 error, verify the caller’s identity and, if appropriate, grant them the missing permission for the required projects.
