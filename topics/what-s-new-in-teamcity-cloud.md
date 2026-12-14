@@ -8,7 +8,7 @@
 
 Large pipelines that do not fit on the screen are now easier to work with in the visual editor. Previously, you could only scroll the editor horizontally. Now you can zoom in and out, drag the canvas to move around it, and focus on a specific job. These controls are available in both view and edit modes.
 
-<img src="pipeline-zoom-pan.png" width="706" alt="Zoom controls in the pipeline visual editor"/>
+<img src="pipeline-zoom-pan.png" thumbnail="true" width="706" alt="Zoom controls in the pipeline visual editor"/>
 
 ### Full changelog
 {id=changelog-2027.1.1}
