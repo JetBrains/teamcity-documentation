@@ -28,7 +28,8 @@
 	</toc-element>
 	<toc-element toc-title="What's New and Upgrade">
 		<toc-element topic="what-s-new-in-teamcity.md">
-			<toc-element topic="teamcity-2026-3-release-notes.md"/>
+			<toc-element topic="teamcity-2026-3-release-notes.md"/><toc-element topic="teamcity-2026-3-1-release-notes.md"/>
+			
 		</toc-element>
 		<toc-element topic="what-s-new-in-teamcity-2026-2.md" hidden="true">
 			<toc-element topic="teamcity-2026-2-release-notes.md"/>
