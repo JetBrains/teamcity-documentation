@@ -133,7 +133,7 @@ object Building_RunTestsLinux : BuildType({
     }
 
     requirements {
-        matches("teamcity.agent.jvm.os.family", "Linux")
+        startsWith("teamcity.agent.jvm.os.name", "Linux")
     }
 })
 ```
@@ -165,7 +165,7 @@ object Building_RunTestsWindows : BuildType({
     }
 
     requirements {
-        matches("teamcity.agent.jvm.os.family", "Windows")
+        startsWith("teamcity.agent.jvm.os.name", "Windows")
     }
 })
 ```
@@ -212,7 +212,7 @@ object Building_BuildDesktopWindows : BuildType({
     }
     
     requirements {
-        matches("teamcity.agent.jvm.os.family", "Windows")
+        startsWith("teamcity.agent.jvm.os.name", "Windows")
     }
 })
 ```
