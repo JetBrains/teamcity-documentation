@@ -2,7 +2,7 @@
 
 <show-structure for="chapter" depth="2"/>
 
-## Build 281805, 15 December 2026
+## Build 282257, 15 December 2026
 
 ### Pipelines visual editor navigation
 
