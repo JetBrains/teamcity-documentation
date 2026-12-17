@@ -166,17 +166,6 @@ Below is the full YAML specification for TeamCity pipelines. Since pipelines are
           },
           "additionalProperties": false
         },
-        "os-family": {
-          "type": "object",
-          "title": "Operating system family",
-          "description": "The operating system family.",
-          "properties": {
-            "os-family": {
-              "type": "string"
-            }
-          },
-          "additionalProperties": false
-        },
         "ram": {
           "type": "object",
           "title": "RAM size",
@@ -224,7 +213,6 @@ Below is the full YAML specification for TeamCity pipelines. Since pipelines are
                 "anyOf": [
                   {"$ref": "#/definitions/runOn/definitions/arch"},
                   {"$ref": "#/definitions/runOn/definitions/cpu"},
-                  {"$ref": "#/definitions/runOn/definitions/os-family"},
                   {"$ref": "#/definitions/runOn/definitions/os-version"},
                   {"$ref": "#/definitions/runOn/definitions/ram"},
                   {"$ref": "#/definitions/runOn/definitions/custom"}
