@@ -31,6 +31,18 @@ Build number: 268273
 
 [Release notes](teamcity-2026-3-release-notes.md)
 
+
+## TeamCity 2026.2.4
+
+Release date: 17 December 2026<br/>
+Build number: 239496
+
+[Windows installer](https://download.jetbrains.com/teamcity/TeamCity-2026.2.4.exe)<br/>
+[Archive with bundled Tomcat (any platform)](https://download.jetbrains.com/teamcity/TeamCity-2026.2.4.tar.gz)
+
+[Release notes](teamcity-2026-2-4-release-notes.md)
+
+
 ## TeamCity 2026.2.3
 
 Release date: 02 December 2026<br/>

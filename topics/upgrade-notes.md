@@ -65,6 +65,12 @@ Unlike the other changes on this page, known issues are unintended side effects 
     * PostgreSQL: 42.7.14
     * Oracle `ojdbc11`: 21.24.0.0
 
+
+## Changes from 2026.2.3 to 2026.2.4
+{id="2026.2.4"}
+
+No potential breaking changes.
+
 ## Changes from 2026.2.2 to 2026.2.3
 {id="2026.2.3"}
 
