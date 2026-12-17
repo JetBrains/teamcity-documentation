@@ -1,7 +1,7 @@
 [//]: # (title: TeamCity 2026.2.4 Release Notes)
 [//]: # (help-id: TeamCity 2026.2.4 Release Notes)
 
-**Build 111111, 17 December 2026**
+**Build 239496, 17 December 2026**
 
 ### Bug
 

@@ -14,7 +14,7 @@ See also: [Documentation for Previous Versions](documentation-for-previous-versi
 ## Current version: TeamCity 2026.2.4
 
 Release date: 17 December 2026<br/>
-Build number: 111111
+Build number: 239496
 
 [Windows installer](https://download.jetbrains.com/teamcity/TeamCity-2026.2.4.exe)<br/>
 [Archive with bundled Tomcat (any platform)](https://download.jetbrains.com/teamcity/TeamCity-2026.2.4.tar.gz)
