@@ -1,6 +1,16 @@
 [//]: # (title: Upgrade Notes)
 [//]: # (help-id: Upgrade Notes)
 
+## Changes from 2026.3 to 2027.1
+{id="2027.1"}
+
+### Empty Values and Read-Only Parameters in Service Messages
+
+If your build scripts use the [`setParameter` service message](service-messages.md#set-parameter), check the [output parameters](use-parameters-in-build-chains.md#Input+and+output+parameters) that downstream builds receive. The following changes can also affect values returned by the `resulting-properties` REST API endpoint while a build is running.
+
+* **Empty values.** The server now accepts `##teamcity[setParameter name='tag' value='']` and sets `tag` to an empty string. Previously, the server reported a missing `value` and kept the previous value even though the agent cleared it. To keep the previous value, skip the message when the new value is empty. Omitting the `value` attribute is still invalid.
+* **Read-only parameters.** The server now ignores attempts to change a read-only parameter, even when the new value is non-empty. Previously, the server could accept a value that the agent rejected. If a script computes a value for downstream builds, store it in a separate writable parameter and reference it in the output parameter.
+
 ## Changes from 2026.3 to 2026.3.1
 {id="2026.3.1"}
 
